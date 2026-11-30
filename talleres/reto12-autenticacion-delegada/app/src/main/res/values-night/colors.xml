@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="exito">#FF81C784</color>
+    <color name="exito_fondo">#FF1B3A1E</color>
+    <color name="fallo">#FFEF9A9A</color>
+    <color name="fallo_fondo">#FF3E1A1A</color>
+</resources>

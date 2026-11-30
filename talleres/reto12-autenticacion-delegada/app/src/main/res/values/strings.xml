@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Autenticación Delegada</string>
+    <string name="titulo">Reto 12 · Delegando la autenticación</string>
+    <string name="intro">Esta app no tiene usuarios ni contraseñas propias. Al elegir un proveedor serás redirigido a su página de inicio de sesión; allí escribes tus credenciales y el proveedor le confirma a la app quién eres (vía Firebase Authentication).</string>
+    <string name="elige_proveedor">Elige un proveedor</string>
+    <string name="btn_google">Continuar con Google</string>
+    <string name="btn_github">Continuar con GitHub</string>
+    <string name="redirigiendo">Esperando respuesta del proveedor…</string>
+    <string name="sesion_iniciada">Sesión iniciada</string>
+    <string name="btn_cerrar_sesion">Cerrar sesión</string>
+    <string name="sin_nombre">(sin nombre)</string>
+    <string name="sin_correo">(correo no compartido)</string>
+    <string name="ok">Aceptar</string>
+
+    <string name="exito_titulo">Autenticación exitosa</string>
+    <string name="exito_detalle">%1$s confirmó tu identidad. ¡Bienvenido, %2$s!</string>
+    <string name="fallo_titulo">Autenticación fallida</string>
+    <string name="sesion_restaurada">Sesión activa: el token de %1$s sigue vigente.</string>
+    <string name="sesion_cerrada">Sesión cerrada</string>
+
+    <string name="err_cancelado">Cancelaste el inicio de sesión con %1$s.</string>
+    <string name="err_sin_cuentas">No hay cuentas de Google en el dispositivo. Agrega una en Ajustes → Cuentas e intenta de nuevo.</string>
+    <string name="err_sin_client_id">Falta configurar Google: habilita el proveedor Google en Firebase Authentication, registra la huella SHA-1 y vuelve a descargar google-services.json.</string>
+    <string name="err_red">No hay conexión a internet.</string>
+    <string name="err_cuenta_existe">Ya existe una cuenta con ese correo creada con otro proveedor. Entra con el proveedor que usaste primero.</string>
+    <string name="err_generico">%1$s rechazó la autenticación: %2$s</string>
+
+    <string name="campo_proveedor">Proveedor</string>
+    <string name="campo_usuario">Usuario</string>
+    <string name="campo_correo">Correo</string>
+    <string name="campo_uid">UID de Firebase</string>
+    <string name="campo_verificado">Correo verificado</string>
+    <string name="campo_ultimo">Último inicio</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+</resources>
